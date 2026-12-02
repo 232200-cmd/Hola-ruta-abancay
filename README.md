@@ -2,4 +2,4 @@
 
 Prototipo de asistente de voz para taxistas de Abancay. Descarga [Hola-Ruta-Abancay.apk](https://github.com/232200-cmd/Hola-ruta-abancay/raw/refs/heads/main/Hola-Ruta-Abancay.apk) e instálalo en un teléfono con Android 8 o posterior. Abre la app, concede los permisos de micrófono y ubicación, y di «Hola Ruta, llévame al Mercado Central».
 
-La app marca la ruta y lee la distancia y el tiempo estimado. Mantén la app abierta durante la prueba. Las estimaciones se calculan sin datos de tráfico en vivo.
+La app marca la ruta y lee la distancia y el tiempo estimado. Toca **Iniciar ruta** o di «Hola Ruta, inicia la ruta» para abrir Google Maps con el destino. Mantén la app abierta durante la prueba. Las estimaciones se calculan sin datos de tráfico en vivo.

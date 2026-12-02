@@ -5,3 +5,5 @@ Prototipo de asistente de voz para taxistas de Abancay. Descarga [Hola-Ruta-Aban
 La app marca la ruta y lee la distancia y el tiempo estimado. Toca **Iniciar ruta** o di «Hola Ruta, inicia la ruta» para abrir Google Maps con el destino. Mantén la app abierta durante la prueba. Las estimaciones se calculan sin datos de tráfico en vivo.
 
 La versión 0.4 incluye [un índice de 307 nombres de vías](datos/) de Abancay y sus alrededores. Prueba «Hola Ruta, llévame al jirón Dos de Mayo» o «Hola Ruta, llévame a la avenida Veintiocho de Julio».
+
+La versión 0.5 permite pedir un destino por referencia. Prueba «Hola Ruta, llévame al cruce de la avenida Enrique Pélach con el jirón Andahuaylas» o «Hola Ruta, llévame a la avenida Enrique Pélach cerca del Mercado Central».
